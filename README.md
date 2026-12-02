@@ -1,73 +1,75 @@
 # Msha Panji 🌿
 
-### Preserving Our Culture, Heritage and Identity
+### Bru Community Cultural Heritage Archive
 
-Welcome to **Msha Panji**, a community-focused cultural preservation project.
+**Bru original-language introduction:**  
+_To be written and reviewed by Bru language speakers and community knowledge holders._
 
-This project aims to document, preserve and share the cultural heritage, traditions, language, stories and knowledge of our community.
+**English translation:**  
+Msha Panji is a community-focused initiative dedicated to documenting, preserving and sharing the cultural heritage, language, history, traditions and knowledge of the Bru community.
 
-Our goal is to help preserve our identity and pass valuable cultural knowledge to future generations.
+Our purpose is to strengthen cultural identity and pass valuable knowledge from one generation to the next.
 
-## 🎯 Our Mission
+## 🌿 Our Mission
 
-- Preserve our community's history and heritage.
-- Document traditional customs, festivals and celebrations.
-- Record and protect our language, stories and oral traditions.
-- Share knowledge about traditional food, clothing and lifestyle.
-- Create a digital collection of photographs, videos and recordings.
-- Encourage younger generations to learn about their cultural roots.
+- Preserve Bru community history and heritage.
+- Document our language, vocabulary, stories and oral traditions.
+- Record festivals, customs and ceremonies.
+- Preserve traditional food, clothing, crafts and lifestyle.
+- Collect photographs, videos and audio recordings with permission.
+- Document community knowledge with respect for its owners.
+- Encourage younger generations to learn about their heritage.
 
 ## 📚 Cultural Archive
 
-Our archive is organised into the following categories:
+| Section | Contents |
+|---|---|
+| History and Heritage | History, origins and traditional heritage |
+| Language and Literature | Bru vocabulary, expressions, stories and oral history |
+| Festivals and Customs | Festivals, ceremonies and traditional customs |
+| Food, Clothing and Lifestyle | Recipes, textiles, ornaments, crafts and daily life |
+| Media Archive | Photographs, videos and audio |
+| Community Knowledge | Traditional knowledge and community practices |
+| Sources and Contributors | References, acknowledgements and permissions |
 
-### 🏛️ History and Traditions
-Historical information, heritage, traditional practices and important events.
+## 🗣️ Language Policy
 
-### 🗣️ Language and Stories
-Words, vocabulary, expressions, folktales, oral histories and traditional stories.
+Bru is the primary language of this archive.
 
-### 🎉 Festivals and Customs
-Traditional festivals, ceremonies, celebrations and community customs.
+Wherever possible, each contribution will follow this order:
 
-### 🍲 Food, Clothing and Lifestyle
-Traditional recipes, clothing, crafts, occupations and everyday cultural practices.
+1. Original Bru-language content.
+2. English translation.
+3. Explanation or cultural context, where needed.
+4. Contributor and source acknowledgement.
 
-### 📸 Photographs, Videos and Audio
-A collection of cultural photographs, videos and audio recordings, shared with appropriate permission.
-
-### 🌱 Community Knowledge and Heritage
-Traditional knowledge, community practices, heritage and valuable experiences passed between generations.
+Translations should be reviewed by competent Bru language speakers. Different dialects, spellings and local variations should be respected and documented.
 
 ## 🤝 Community Participation
 
-This project welcomes contributions from community members who wish to help preserve and document our heritage.
+We welcome contributions from Bru community members, elders, storytellers, language speakers, researchers and cultural knowledge holders.
 
 Contributions may include:
-- Historical information and personal accounts.
-- Traditional stories and vocabulary.
-- Photographs and recordings.
-- Descriptions of customs and festivals.
+- Historical accounts and oral histories.
+- Words, phrases and traditional stories.
+- Festival and ceremony descriptions.
+- Traditional recipes, clothing and crafts.
+- Photographs, recordings and videos.
 - Corrections and additional cultural information.
 
-Please follow our contribution guidelines before submitting material.
+## 🔒 Privacy and Cultural Responsibility
 
-## 🔒 Respect and Cultural Responsibility
-
-- Respect elders, knowledge holders and community traditions.
-- Obtain permission before sharing photographs, recordings or personal stories.
+- Obtain permission before publishing personal stories, photographs and recordings.
+- Respect elders and knowledge holders.
 - Credit contributors and original sources.
-- Verify information wherever possible.
-- Do not publish sacred, private or culturally restricted knowledge without explicit community permission.
+- Verify information before adding it to the archive.
+- Respect local and regional cultural variations.
+- Do not publish sacred, restricted or sensitive knowledge without explicit permission.
+- Keep private community materials within the authorised archive.
 
-## 📖 Sources and Acknowledgements
+## 🌱 Our Vision
 
-We value the knowledge of community members, elders, researchers and cultural contributors.
+To create a lasting digital archive that preserves Bru culture, strengthens our identity and connects present and future generations.
 
-Sources and contributors will be acknowledged wherever appropriate.
+**Our Culture. Our Heritage. Our Identity. Our Future.**
 
-## 🌿 Our Vision
-
-To preserve our cultural identity, strengthen connections between generations and create a valuable cultural archive for our community.
-
-**Our culture, our heritage, our identity — preserved for future generations.**
